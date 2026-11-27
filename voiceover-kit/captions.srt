@@ -1,0 +1,875 @@
+1
+00:00:00,400 --> 00:00:03,071
+Welcome to the HTML masterclass.
+
+2
+00:00:03,071 --> 00:00:07,661
+This is your home for learning how web pages are built,
+
+3
+00:00:07,661 --> 00:00:11,500
+from the very first tag to a finished website.
+
+4
+00:00:11,500 --> 00:00:13,870
+Here is a quick introduction.
+
+5
+00:00:13,870 --> 00:00:17,302
+HTML stands for HyperText Markup Language.
+
+6
+00:00:17,302 --> 00:00:20,326
+It describes the structure of a page:
+
+7
+00:00:20,326 --> 00:00:22,288
+which part is a heading,
+
+8
+00:00:22,288 --> 00:00:25,720
+which is a paragraph, and which is a link.
+
+9
+00:00:25,720 --> 00:00:30,244
+Over the next fifteen minutes we will write real code,
+
+10
+00:00:30,244 --> 00:00:34,600
+and watch the browser build each element as we type.
+
+11
+00:00:35,400 --> 00:00:38,075
+You do not need expensive software.
+
+12
+00:00:38,075 --> 00:00:40,750
+HTML Editors are just text editors.
+
+13
+00:00:40,750 --> 00:00:44,112
+Visual Studio Code is a popular free choice,
+
+14
+00:00:44,112 --> 00:00:45,870
+and even Notepad works.
+
+15
+00:00:45,870 --> 00:00:50,492
+Write your code, save the file with a dot h t
+
+16
+00:00:50,492 --> 00:00:54,600
+m l ending, then open it in any browser.
+
+17
+00:00:55,400 --> 00:01:00,206
+HTML Basic means the skeleton that every page shares.
+
+18
+00:01:00,206 --> 00:01:04,740
+The doctype tells the browser this is modern HTML.
+
+19
+00:01:04,740 --> 00:01:10,386
+Inside the html element, the head holds information about the page,
+
+20
+00:01:10,386 --> 00:01:14,600
+and the body holds everything people actually see.
+
+21
+00:01:15,400 --> 00:01:19,012
+HTML Elements are built from a start tag,
+
+22
+00:01:19,012 --> 00:01:21,567
+some content, and an end tag.
+
+23
+00:01:21,567 --> 00:01:24,033
+The opening p tag, the text,
+
+24
+00:01:24,033 --> 00:01:28,350
+and the closing p tag make one paragraph element.
+
+25
+00:01:28,350 --> 00:01:31,519
+Remember: the tag is only the label,
+
+26
+00:01:31,519 --> 00:01:34,600
+but the element is the whole thing.
+
+27
+00:01:35,400 --> 00:01:39,967
+Attributes give extra information to an element.
+
+28
+00:01:39,967 --> 00:01:45,010
+They live inside the start tag as a name and a value.
+
+29
+00:01:45,010 --> 00:01:49,034
+The href attribute tells a link where to go.
+
+30
+00:01:49,034 --> 00:01:52,600
+Always wrap attribute values in quotes.
+
+31
+00:01:53,400 --> 00:01:56,042
+HTML Headings go from h1 to h6.
+
+32
+00:01:56,042 --> 00:01:58,685
+Use h1 once for the main title,
+
+33
+00:01:58,685 --> 00:02:02,350
+and smaller levels for sections beneath it.
+
+34
+00:02:02,350 --> 00:02:05,701
+Choose headings for structure, not just for size,
+
+35
+00:02:05,701 --> 00:02:09,600
+because search engines and screen readers depend on them.
+
+36
+00:02:10,400 --> 00:02:13,297
+Paragraphs use the p element.
+
+37
+00:02:13,297 --> 00:02:19,490
+The browser ignores extra spaces and line breaks in your code.
+
+38
+00:02:19,490 --> 00:02:22,111
+To force a new line,
+
+39
+00:02:22,111 --> 00:02:24,600
+use the br element.
+
+40
+00:02:25,400 --> 00:02:31,153
+HTML Styles change how an element looks with the style attribute.
+
+41
+00:02:31,153 --> 00:02:33,808
+Write a CSS property, a colon,
+
+42
+00:02:33,808 --> 00:02:34,870
+and a value.
+
+43
+00:02:34,870 --> 00:02:39,600
+Here the heading turns purple and the text grows larger.
+
+44
+00:02:40,400 --> 00:02:44,134
+Time for Project I: a basic personal webpage.
+
+45
+00:02:44,134 --> 00:02:46,374
+We combine what we learned:
+
+46
+00:02:46,374 --> 00:02:49,527
+a title, a heading, a short paragraph,
+
+47
+00:02:49,527 --> 00:02:50,440
+and a link.
+
+48
+00:02:50,440 --> 00:02:55,216
+Notice how the browser shows each element the moment its line
+
+49
+00:02:55,216 --> 00:02:59,600
+is complete. Try writing it yourself with your own name.
+
+50
+00:03:00,400 --> 00:03:03,223
+HTML Formatting adds meaning to text.
+
+51
+00:03:03,223 --> 00:03:06,734
+Strong marks important text, em adds emphasis,
+
+52
+00:03:06,734 --> 00:03:08,260
+and mark highlights.
+
+53
+00:03:08,260 --> 00:03:13,363
+Sub and sup make small text for chemistry and powers,
+
+54
+00:03:13,363 --> 00:03:17,600
+and del and ins show removed and added text.
+
+55
+00:03:18,400 --> 00:03:22,477
+HTML Quotations: use blockquote for a long quote,
+
+56
+00:03:22,477 --> 00:03:24,724
+q for a short inline quote,
+
+57
+00:03:24,724 --> 00:03:27,470
+and cite for the title of a work.
+
+58
+00:03:27,470 --> 00:03:31,600
+The browser adds the quotation marks to q for you.
+
+59
+00:03:32,400 --> 00:03:34,850
+HTML Comments are notes for humans.
+
+60
+00:03:34,850 --> 00:03:37,160
+Write them between angle bracket,
+
+61
+00:03:37,160 --> 00:03:39,120
+exclamation mark, dash dash.
+
+62
+00:03:39,120 --> 00:03:43,600
+The browser hides them, so they are perfect for reminders.
+
+63
+00:03:44,400 --> 00:03:47,955
+HTML Colors can be names like tomato,
+
+64
+00:03:47,955 --> 00:03:51,125
+hex codes that start with a hash,
+
+65
+00:03:51,125 --> 00:03:52,470
+or RGB values.
+
+66
+00:03:52,470 --> 00:03:55,719
+Use the CSS color property for text,
+
+67
+00:03:55,719 --> 00:03:59,600
+and background color for the box behind it.
+
+68
+00:04:00,400 --> 00:04:03,875
+HTML CSS styles many elements at once.
+
+69
+00:04:03,875 --> 00:04:06,709
+Put a style block in your page,
+
+70
+00:04:06,709 --> 00:04:11,190
+write a selector, then rules inside curly braces.
+
+71
+00:04:11,190 --> 00:04:15,600
+One rule here changes every paragraph on the page.
+
+72
+00:04:16,400 --> 00:04:18,467
+Project II is a formatted,
+
+73
+00:04:18,467 --> 00:04:22,205
+styled introduction page. We add a style block,
+
+74
+00:04:22,205 --> 00:04:24,590
+emphasis, a quote, and colors.
+
+75
+00:04:24,590 --> 00:04:29,600
+Plain text becomes a designed page in just a few lines.
+
+76
+00:04:30,400 --> 00:04:32,845
+HTML Links use the a element.
+
+77
+00:04:32,845 --> 00:04:36,301
+The href attribute holds the destination,
+
+78
+00:04:36,301 --> 00:04:40,600
+and the text between the tags is what people click.
+
+79
+00:04:41,400 --> 00:04:43,699
+HTML Images use the img element.
+
+80
+00:04:43,699 --> 00:04:46,356
+The src attribute points to the file,
+
+81
+00:04:46,356 --> 00:04:50,235
+and the alt attribute describes it for screen readers.
+
+82
+00:04:50,235 --> 00:04:51,600
+Always include alt.
+
+83
+00:04:52,400 --> 00:04:55,157
+A favicon is the small tab icon,
+
+84
+00:04:55,157 --> 00:04:58,431
+added with a link element in the head.
+
+85
+00:04:58,431 --> 00:05:01,446
+The HTML Page Title sits beside it,
+
+86
+00:05:01,446 --> 00:05:03,600
+set by the title element.
+
+87
+00:05:04,400 --> 00:05:07,876
+HTML Tables arrange data in rows and columns.
+
+88
+00:05:07,876 --> 00:05:09,189
+Each tr is a row,
+
+89
+00:05:09,189 --> 00:05:10,734
+th is a header cell,
+
+90
+00:05:10,734 --> 00:05:12,433
+and td is a data cell.
+
+91
+00:05:12,433 --> 00:05:15,600
+Use tables for data, not for page layout.
+
+92
+00:05:16,400 --> 00:05:19,379
+HTML Lists come in two main kinds:
+
+93
+00:05:19,379 --> 00:05:22,446
+ul for bullets, and ol for numbers.
+
+94
+00:05:22,446 --> 00:05:25,600
+Each item sits inside an li element.
+
+95
+00:05:26,400 --> 00:05:31,277
+In Project III we build a mini information page with a
+
+96
+00:05:31,277 --> 00:05:33,626
+heading, an image, a list,
+
+97
+00:05:33,626 --> 00:05:37,600
+and a table. Four elements working together.
+
+98
+00:05:38,400 --> 00:05:41,642
+Block and inline elements differ.
+
+99
+00:05:41,642 --> 00:05:43,312
+A div is a block:
+
+100
+00:05:43,312 --> 00:05:45,375
+it starts a new line.
+
+101
+00:05:45,375 --> 00:05:49,600
+A span is inline: it stays inside the text.
+
+102
+00:05:50,400 --> 00:05:55,415
+HTML Classes group elements: many elements can share one class name.
+
+103
+00:05:55,415 --> 00:05:56,963
+An HTML ID is unique:
+
+104
+00:05:56,963 --> 00:05:59,544
+one id belongs to one element only.
+
+105
+00:05:59,544 --> 00:06:03,600
+In CSS, a dot targets a class and a hash targets an id.
+
+106
+00:06:04,400 --> 00:06:09,156
+Project IV builds a structured page using div,
+
+107
+00:06:09,156 --> 00:06:14,844
+classes, and IDs: a title area and cards that share one
+
+108
+00:06:14,844 --> 00:06:19,600
+class. Notice how one class styles every card.
+
+109
+00:06:20,400 --> 00:06:23,550
+HTML Buttons use the button element.
+
+110
+00:06:23,550 --> 00:06:26,350
+By itself a button does nothing.
+
+111
+00:06:26,350 --> 00:06:31,250
+Add an onclick attribute, and the user can trigger code.
+
+112
+00:06:31,250 --> 00:06:35,351
+Watch the click: the text changes at once.
+
+113
+00:06:35,351 --> 00:06:41,600
+Use type button, submit, or reset to say what the button is for.
+
+114
+00:06:42,400 --> 00:06:46,161
+HTML Iframes embed one page inside another.
+
+115
+00:06:46,161 --> 00:06:49,047
+The src attribute loads the page,
+
+116
+00:06:49,047 --> 00:06:54,470
+and the title attribute describes it for assistive technology.
+
+117
+00:06:54,470 --> 00:06:58,727
+Here a small page lives inside our page.
+
+118
+00:06:58,727 --> 00:07:01,600
+Only embed sites you trust.
+
+119
+00:07:02,400 --> 00:07:06,859
+HTML JavaScript goes inside the script element.
+
+120
+00:07:06,859 --> 00:07:13,120
+JavaScript can find an element by its id and change what it shows.
+
+121
+00:07:13,120 --> 00:07:19,137
+In this example, clicking the button runs a function that writes
+
+122
+00:07:19,137 --> 00:07:22,240
+a new message into the paragraph.
+
+123
+00:07:22,240 --> 00:07:25,280
+HTML gives structure, CSS gives style,
+
+124
+00:07:25,280 --> 00:07:27,600
+and JavaScript adds behavior.
+
+125
+00:07:28,400 --> 00:07:32,774
+HTML File Paths tell the browser where a file lives.
+
+126
+00:07:32,774 --> 00:07:36,811
+A relative path like images slash logo dot s v g
+
+127
+00:07:36,811 --> 00:07:39,250
+starts from the current page.
+
+128
+00:07:39,250 --> 00:07:42,521
+Two dots and a slash go up one folder.
+
+129
+00:07:42,521 --> 00:07:47,600
+A full URL starts with https and points to another website.
+
+130
+00:07:48,400 --> 00:07:54,113
+The HTML Head holds information about the page that people do
+
+131
+00:07:54,113 --> 00:07:56,736
+not see directly: the title,
+
+132
+00:07:56,736 --> 00:08:00,482
+the character set, the viewport setting,
+
+133
+00:08:00,482 --> 00:08:03,760
+links to style sheets, and scripts.
+
+134
+00:08:03,760 --> 00:08:07,600
+Everything visible belongs in the body instead.
+
+135
+00:08:08,400 --> 00:08:12,831
+HTML Layout means arranging a page into areas.
+
+136
+00:08:12,831 --> 00:08:16,394
+A typical layout has a header on top,
+
+137
+00:08:16,394 --> 00:08:20,439
+navigation and main content in the middle,
+
+138
+00:08:20,439 --> 00:08:23,040
+and a footer at the bottom.
+
+139
+00:08:23,040 --> 00:08:29,600
+Flexbox, with display flex, places the navigation and the content side by side.
+
+140
+00:08:30,400 --> 00:08:35,946
+Responsive HTML adapts to every screen size.
+
+141
+00:08:35,946 --> 00:08:42,753
+First, add the viewport meta tag in the head so phones
+
+142
+00:08:42,753 --> 00:08:44,770
+do not zoom out.
+
+143
+00:08:44,770 --> 00:08:50,921
+Then use a CSS media query to change the layout.
+
+144
+00:08:50,921 --> 00:08:57,840
+Watch the page shrink from desktop to tablet to phone.
+
+145
+00:08:57,840 --> 00:09:03,485
+When the width drops below seven hundred pixels,
+
+146
+00:09:03,485 --> 00:09:09,600
+the media query stacks the cards in a single column.
+
+147
+00:09:10,400 --> 00:09:18,302
+Project V is a responsive webpage with navigation and a flexible
+
+148
+00:09:18,302 --> 00:09:25,340
+layout. A grid of cards shows three columns on a desktop.
+
+149
+00:09:25,340 --> 00:09:31,416
+On a phone, the same page switches to one column.
+
+150
+00:09:31,416 --> 00:09:36,748
+No code changes are needed between devices;
+
+151
+00:09:36,748 --> 00:09:39,600
+the page simply adapts.
+
+152
+00:09:40,400 --> 00:09:45,411
+HTML Computer Code has special elements.
+
+153
+00:09:45,411 --> 00:09:49,795
+Use code for a short piece of code,
+
+154
+00:09:49,795 --> 00:09:54,680
+and pre to keep spaces and line breaks.
+
+155
+00:09:54,680 --> 00:09:58,309
+The kbd element marks keyboard keys,
+
+156
+00:09:58,309 --> 00:10:03,551
+samp shows program output, and var marks a variable.
+
+157
+00:10:03,551 --> 00:10:09,600
+Notice the monospace font the browser applies automatically.
+
+158
+00:10:10,400 --> 00:10:16,391
+HTML Semantics means choosing elements for their meaning.
+
+159
+00:10:16,391 --> 00:10:19,650
+A div says nothing, but header,
+
+160
+00:10:19,650 --> 00:10:27,218
+nav, main, article, section, aside and footer describe exactly what each
+
+161
+00:10:27,218 --> 00:10:29,320
+part of the page is.
+
+162
+00:10:29,320 --> 00:10:36,936
+Watch the tree grow: the body contains a header with navigation,
+
+163
+00:10:36,936 --> 00:10:40,030
+a main area, and a footer.
+
+164
+00:10:40,030 --> 00:10:47,600
+Search engines, screen readers and other developers all benefit from this meaning.
+
+165
+00:10:48,400 --> 00:10:51,773
+Project VI is a semantic webpage.
+
+166
+00:10:51,773 --> 00:10:55,453
+We replace generic divs with header,
+
+167
+00:10:55,453 --> 00:10:58,520
+nav, main, article and footer.
+
+168
+00:10:58,520 --> 00:11:05,203
+The page looks similar, but the structure now explains itself to
+
+169
+00:11:05,203 --> 00:11:12,198
+browsers and assistive tools. The dashed outlines are only there to
+
+170
+00:11:12,198 --> 00:11:14,600
+help you see the boxes.
+
+171
+00:11:15,400 --> 00:11:20,053
+The HTML Dialog element creates a popup box.
+
+172
+00:11:20,053 --> 00:11:25,340
+It stays hidden until JavaScript calls show modal.
+
+173
+00:11:25,340 --> 00:11:28,787
+Watch the page dim behind it.
+
+174
+00:11:28,787 --> 00:11:35,563
+The dialog contains a message and a close button inside a
+
+175
+00:11:35,563 --> 00:11:39,010
+form that uses method dialog.
+
+176
+00:11:39,010 --> 00:11:44,600
+Always give users a clear way to close it.
+
+177
+00:11:45,400 --> 00:11:50,041
+The HTML Style Guide gives habits for clean code.
+
+178
+00:11:50,041 --> 00:11:54,587
+Use lowercase tag names, quote attribute values,
+
+179
+00:11:54,587 --> 00:11:56,860
+and close your elements.
+
+180
+00:11:56,860 --> 00:12:01,223
+Add the lang attribute to the html element,
+
+181
+00:12:01,223 --> 00:12:03,861
+write alt text for images,
+
+182
+00:12:03,861 --> 00:12:06,600
+and indent nested elements.
+
+183
+00:12:07,400 --> 00:12:12,186
+HTML Entities let you show reserved characters.
+
+184
+00:12:12,186 --> 00:12:15,955
+The less than sign would start a tag,
+
+185
+00:12:15,955 --> 00:12:20,130
+so write ampersand l t semicolon instead.
+
+186
+00:12:20,130 --> 00:12:24,087
+Entities also give us HTML Symbols,
+
+187
+00:12:24,087 --> 00:12:27,139
+such as the copyright sign,
+
+188
+00:12:27,139 --> 00:12:30,078
+the euro sign, and arrows.
+
+189
+00:12:30,078 --> 00:12:34,600
+You can write them by name or by number.
+
+190
+00:12:35,400 --> 00:12:39,487
+HTML Emojis are just characters.
+
+191
+00:12:39,487 --> 00:12:44,341
+Paste one directly, or use its number,
+
+192
+00:12:44,341 --> 00:12:50,600
+like ampersand hash one two eight zero zero five.
+
+193
+00:12:51,400 --> 00:12:55,800
+HTML Charsets tell the browser how to read text.
+
+194
+00:12:55,800 --> 00:12:59,008
+Add meta charset UTF-8 in the head.
+
+195
+00:12:59,008 --> 00:13:04,600
+Without it, an accented letter can turn into strange symbols.
+
+196
+00:13:05,400 --> 00:13:11,196
+URL encode replaces unsafe characters with a percent sign and a
+
+197
+00:13:11,196 --> 00:13:14,600
+code. A space becomes percent twenty.
+
+198
+00:13:15,400 --> 00:13:23,388
+Finally, HTML vs XHTML. XHTML is HTML written with the strict
+
+199
+00:13:23,388 --> 00:13:28,496
+rules of XML. Every tag must be closed,
+
+200
+00:13:28,496 --> 00:13:33,210
+so a line break is written br slash.
+
+201
+00:13:33,210 --> 00:13:36,248
+Tag names must be lowercase,
+
+202
+00:13:36,248 --> 00:13:41,130
+and attribute values must always have quotes.
+
+203
+00:13:41,130 --> 00:13:47,405
+HTML5 is forgiving: the browser fixes small mistakes.
+
+204
+00:13:47,405 --> 00:13:52,615
+XHTML refuses to display a page with errors.
+
+205
+00:13:52,615 --> 00:13:59,600
+Today we write HTML5, but we keep the tidy habits of XHTML.
+
+206
+00:14:00,400 --> 00:14:07,005
+Project VII combines everything into one mini website:
+
+207
+00:14:07,005 --> 00:14:11,408
+semantic structure, a styled header,
+
+208
+00:14:11,408 --> 00:14:13,977
+a form with an input,
+
+209
+00:14:13,977 --> 00:14:16,790
+a button, and a dialog.
+
+210
+00:14:16,790 --> 00:14:20,532
+Watch the page build itself.
+
+211
+00:14:20,532 --> 00:14:25,211
+Then try it: the user types a name,
+
+212
+00:14:25,211 --> 00:14:31,760
+clicks the button, and a friendly dialog appears.
+
+213
+00:14:31,760 --> 00:14:34,255
+This one page uses elements,
+
+214
+00:14:34,255 --> 00:14:39,600
+attributes, forms, and JavaScript together. Congratulations!
+
+215
+00:14:40,400 --> 00:14:42,546
+That is the full journey:
+
+216
+00:14:42,546 --> 00:14:47,181
+fundamentals, content and structure, interactive HTML,
+
+217
+00:14:47,181 --> 00:14:49,070
+and advanced concepts.
+
+218
+00:14:49,070 --> 00:14:55,475
+Keep building small pages, and read your own code out loud.
+
+219
+00:14:55,475 --> 00:14:59,600
+Thanks for watching, and happy coding.

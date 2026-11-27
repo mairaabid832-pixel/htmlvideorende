@@ -1,0 +1,1152 @@
+{
+ "meta": {
+  "title": "HTML Masterclass",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSeconds": 900
+ },
+ "syllabus": [
+  {
+   "id": 1,
+   "part": "A",
+   "title": "HTML Home"
+  },
+  {
+   "id": 2,
+   "part": "A",
+   "title": "HTML Introduction"
+  },
+  {
+   "id": 3,
+   "part": "A",
+   "title": "HTML Editors"
+  },
+  {
+   "id": 4,
+   "part": "A",
+   "title": "HTML Basic"
+  },
+  {
+   "id": 5,
+   "part": "A",
+   "title": "HTML Elements"
+  },
+  {
+   "id": 6,
+   "part": "A",
+   "title": "HTML Attributes"
+  },
+  {
+   "id": 7,
+   "part": "A",
+   "title": "HTML Headings"
+  },
+  {
+   "id": 8,
+   "part": "A",
+   "title": "HTML Paragraphs"
+  },
+  {
+   "id": 9,
+   "part": "A",
+   "title": "HTML Styles"
+  },
+  {
+   "id": 10,
+   "part": "A",
+   "title": "HTML Project I"
+  },
+  {
+   "id": 11,
+   "part": "A",
+   "title": "HTML Formatting"
+  },
+  {
+   "id": 12,
+   "part": "A",
+   "title": "HTML Quotations"
+  },
+  {
+   "id": 13,
+   "part": "A",
+   "title": "HTML Comments"
+  },
+  {
+   "id": 14,
+   "part": "A",
+   "title": "HTML Colors"
+  },
+  {
+   "id": 15,
+   "part": "A",
+   "title": "HTML CSS"
+  },
+  {
+   "id": 16,
+   "part": "A",
+   "title": "HTML Project II"
+  },
+  {
+   "id": 17,
+   "part": "B",
+   "title": "HTML Links"
+  },
+  {
+   "id": 18,
+   "part": "B",
+   "title": "HTML Images"
+  },
+  {
+   "id": 19,
+   "part": "B",
+   "title": "HTML Favicon"
+  },
+  {
+   "id": 20,
+   "part": "B",
+   "title": "HTML Page Title"
+  },
+  {
+   "id": 21,
+   "part": "B",
+   "title": "HTML Tables"
+  },
+  {
+   "id": 22,
+   "part": "B",
+   "title": "HTML Lists"
+  },
+  {
+   "id": 23,
+   "part": "B",
+   "title": "HTML Project III"
+  },
+  {
+   "id": 24,
+   "part": "B",
+   "title": "HTML Block & Inline Elements"
+  },
+  {
+   "id": 25,
+   "part": "B",
+   "title": "HTML Div"
+  },
+  {
+   "id": 26,
+   "part": "B",
+   "title": "HTML Classes"
+  },
+  {
+   "id": 27,
+   "part": "B",
+   "title": "HTML ID"
+  },
+  {
+   "id": 28,
+   "part": "B",
+   "title": "HTML Project IV"
+  },
+  {
+   "id": 29,
+   "part": "C",
+   "title": "HTML Buttons"
+  },
+  {
+   "id": 30,
+   "part": "C",
+   "title": "HTML Iframes"
+  },
+  {
+   "id": 31,
+   "part": "C",
+   "title": "HTML JavaScript"
+  },
+  {
+   "id": 32,
+   "part": "C",
+   "title": "HTML File Paths"
+  },
+  {
+   "id": 33,
+   "part": "C",
+   "title": "HTML Head"
+  },
+  {
+   "id": 34,
+   "part": "C",
+   "title": "HTML Layout"
+  },
+  {
+   "id": 35,
+   "part": "C",
+   "title": "HTML Responsive"
+  },
+  {
+   "id": 36,
+   "part": "C",
+   "title": "HTML Project V"
+  },
+  {
+   "id": 37,
+   "part": "D",
+   "title": "HTML Computer Code"
+  },
+  {
+   "id": 38,
+   "part": "D",
+   "title": "HTML Semantics"
+  },
+  {
+   "id": 39,
+   "part": "D",
+   "title": "HTML Project VI"
+  },
+  {
+   "id": 40,
+   "part": "D",
+   "title": "HTML Dialog"
+  },
+  {
+   "id": 41,
+   "part": "D",
+   "title": "HTML Style Guide"
+  },
+  {
+   "id": 42,
+   "part": "D",
+   "title": "HTML Entities"
+  },
+  {
+   "id": 43,
+   "part": "D",
+   "title": "HTML Symbols"
+  },
+  {
+   "id": 44,
+   "part": "D",
+   "title": "HTML Emojis"
+  },
+  {
+   "id": 45,
+   "part": "D",
+   "title": "HTML Charsets"
+  },
+  {
+   "id": 46,
+   "part": "D",
+   "title": "HTML URL Encode"
+  },
+  {
+   "id": 47,
+   "part": "D",
+   "title": "HTML vs. XHTML"
+  },
+  {
+   "id": 48,
+   "part": "D",
+   "title": "HTML Project VII"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "intro",
+   "title": "Welcome to HTML",
+   "start": 0,
+   "end": 35,
+   "covers": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "editors",
+   "title": "Editors",
+   "start": 35,
+   "end": 55,
+   "covers": [
+    3
+   ]
+  },
+  {
+   "id": "basic",
+   "title": "Basic Page Structure",
+   "start": 55,
+   "end": 75,
+   "covers": [
+    4
+   ]
+  },
+  {
+   "id": "elements",
+   "title": "Elements",
+   "start": 75,
+   "end": 95,
+   "covers": [
+    5
+   ]
+  },
+  {
+   "id": "attributes",
+   "title": "Attributes",
+   "start": 95,
+   "end": 113,
+   "covers": [
+    6
+   ]
+  },
+  {
+   "id": "headings",
+   "title": "Headings",
+   "start": 113,
+   "end": 130,
+   "covers": [
+    7
+   ]
+  },
+  {
+   "id": "paragraphs",
+   "title": "Paragraphs",
+   "start": 130,
+   "end": 145,
+   "covers": [
+    8
+   ]
+  },
+  {
+   "id": "styles",
+   "title": "Styles",
+   "start": 145,
+   "end": 160,
+   "covers": [
+    9
+   ]
+  },
+  {
+   "id": "project1",
+   "title": "Project I: Personal Page",
+   "start": 160,
+   "end": 180,
+   "covers": [
+    10
+   ]
+  },
+  {
+   "id": "formatting",
+   "title": "Formatting",
+   "start": 180,
+   "end": 198,
+   "covers": [
+    11
+   ]
+  },
+  {
+   "id": "quotations",
+   "title": "Quotations",
+   "start": 198,
+   "end": 212,
+   "covers": [
+    12
+   ]
+  },
+  {
+   "id": "comments",
+   "title": "Comments",
+   "start": 212,
+   "end": 224,
+   "covers": [
+    13
+   ]
+  },
+  {
+   "id": "colors",
+   "title": "Colors",
+   "start": 224,
+   "end": 240,
+   "covers": [
+    14
+   ]
+  },
+  {
+   "id": "css",
+   "title": "CSS",
+   "start": 240,
+   "end": 256,
+   "covers": [
+    15
+   ]
+  },
+  {
+   "id": "project2",
+   "title": "Project II: Styled Intro",
+   "start": 256,
+   "end": 270,
+   "covers": [
+    16
+   ]
+  },
+  {
+   "id": "links",
+   "title": "Links",
+   "start": 270,
+   "end": 281,
+   "covers": [
+    17
+   ]
+  },
+  {
+   "id": "images",
+   "title": "Images",
+   "start": 281,
+   "end": 292,
+   "covers": [
+    18
+   ]
+  },
+  {
+   "id": "icons",
+   "title": "Favicon and Page Title",
+   "start": 292,
+   "end": 304,
+   "covers": [
+    19,
+    20
+   ]
+  },
+  {
+   "id": "tables",
+   "title": "Tables",
+   "start": 304,
+   "end": 316,
+   "covers": [
+    21
+   ]
+  },
+  {
+   "id": "lists",
+   "title": "Lists",
+   "start": 316,
+   "end": 326,
+   "covers": [
+    22
+   ]
+  },
+  {
+   "id": "project3",
+   "title": "Project III: Info Page",
+   "start": 326,
+   "end": 338,
+   "covers": [
+    23
+   ]
+  },
+  {
+   "id": "blockdiv",
+   "title": "Block, Inline and Div",
+   "start": 338,
+   "end": 350,
+   "covers": [
+    24,
+    25
+   ]
+  },
+  {
+   "id": "classid",
+   "title": "Classes and IDs",
+   "start": 350,
+   "end": 364,
+   "covers": [
+    26,
+    27
+   ]
+  },
+  {
+   "id": "project4",
+   "title": "Project IV: Structured Page",
+   "start": 364,
+   "end": 380,
+   "covers": [
+    28
+   ]
+  },
+  {
+   "id": "buttons",
+   "title": "Buttons",
+   "start": 380,
+   "end": 402,
+   "covers": [
+    29
+   ]
+  },
+  {
+   "id": "iframes",
+   "title": "Iframes",
+   "start": 402,
+   "end": 422,
+   "covers": [
+    30
+   ]
+  },
+  {
+   "id": "javascript",
+   "title": "JavaScript",
+   "start": 422,
+   "end": 448,
+   "covers": [
+    31
+   ]
+  },
+  {
+   "id": "filepaths",
+   "title": "File Paths",
+   "start": 448,
+   "end": 468,
+   "covers": [
+    32
+   ]
+  },
+  {
+   "id": "head",
+   "title": "Head",
+   "start": 468,
+   "end": 488,
+   "covers": [
+    33
+   ]
+  },
+  {
+   "id": "layout",
+   "title": "Layout",
+   "start": 488,
+   "end": 510,
+   "covers": [
+    34
+   ]
+  },
+  {
+   "id": "responsive",
+   "title": "Responsive Design",
+   "start": 510,
+   "end": 550,
+   "covers": [
+    35
+   ]
+  },
+  {
+   "id": "project5",
+   "title": "Project V: Responsive Page",
+   "start": 550,
+   "end": 580,
+   "covers": [
+    36
+   ]
+  },
+  {
+   "id": "code",
+   "title": "Computer Code",
+   "start": 580,
+   "end": 610,
+   "covers": [
+    37
+   ]
+  },
+  {
+   "id": "semantics",
+   "title": "Semantics",
+   "start": 610,
+   "end": 648,
+   "covers": [
+    38
+   ]
+  },
+  {
+   "id": "project6",
+   "title": "Project VI: Semantic Page",
+   "start": 648,
+   "end": 675,
+   "covers": [
+    39
+   ]
+  },
+  {
+   "id": "dialog",
+   "title": "Dialog",
+   "start": 675,
+   "end": 705,
+   "covers": [
+    40
+   ]
+  },
+  {
+   "id": "styleguide",
+   "title": "Style Guide",
+   "start": 705,
+   "end": 727,
+   "covers": [
+    41
+   ]
+  },
+  {
+   "id": "entities",
+   "title": "Entities and Symbols",
+   "start": 727,
+   "end": 755,
+   "covers": [
+    42,
+    43
+   ]
+  },
+  {
+   "id": "emojis",
+   "title": "Emojis",
+   "start": 755,
+   "end": 771,
+   "covers": [
+    44
+   ]
+  },
+  {
+   "id": "charsets",
+   "title": "Charsets",
+   "start": 771,
+   "end": 785,
+   "covers": [
+    45
+   ]
+  },
+  {
+   "id": "urlencode",
+   "title": "URL Encode",
+   "start": 785,
+   "end": 795,
+   "covers": [
+    46
+   ]
+  },
+  {
+   "id": "xhtml",
+   "title": "HTML vs XHTML",
+   "start": 795,
+   "end": 840,
+   "covers": [
+    47
+   ]
+  },
+  {
+   "id": "project7",
+   "title": "Project VII: Final Mini Website",
+   "start": 840,
+   "end": 880,
+   "covers": [
+    48
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Recap",
+   "start": 880,
+   "end": 900,
+   "covers": []
+  }
+ ],
+ "narration": [
+  {
+   "scene": "intro",
+   "start": 0.4,
+   "end": 11.5,
+   "text": "Welcome to the HTML masterclass. This is your home for learning how web pages are built, from the very first tag to a finished website."
+  },
+  {
+   "scene": "intro",
+   "start": 11.5,
+   "end": 25.72,
+   "text": "Here is a quick introduction. HTML stands for HyperText Markup Language. It describes the structure of a page: which part is a heading, which is a paragraph, and which is a link."
+  },
+  {
+   "scene": "intro",
+   "start": 25.72,
+   "end": 34.6,
+   "text": "Over the next fifteen minutes we will write real code, and watch the browser build each element as we type."
+  },
+  {
+   "scene": "editors",
+   "start": 35.4,
+   "end": 45.87,
+   "text": "You do not need expensive software. HTML Editors are just text editors. Visual Studio Code is a popular free choice, and even Notepad works."
+  },
+  {
+   "scene": "editors",
+   "start": 45.87,
+   "end": 54.6,
+   "text": "Write your code, save the file with a dot h t m l ending, then open it in any browser."
+  },
+  {
+   "scene": "basic",
+   "start": 55.4,
+   "end": 64.74,
+   "text": "HTML Basic means the skeleton that every page shares. The doctype tells the browser this is modern HTML."
+  },
+  {
+   "scene": "basic",
+   "start": 64.74,
+   "end": 74.6,
+   "text": "Inside the html element, the head holds information about the page, and the body holds everything people actually see."
+  },
+  {
+   "scene": "elements",
+   "start": 75.4,
+   "end": 88.35,
+   "text": "HTML Elements are built from a start tag, some content, and an end tag. The opening p tag, the text, and the closing p tag make one paragraph element."
+  },
+  {
+   "scene": "elements",
+   "start": 88.35,
+   "end": 94.6,
+   "text": "Remember: the tag is only the label, but the element is the whole thing."
+  },
+  {
+   "scene": "attributes",
+   "start": 95.4,
+   "end": 105.01,
+   "text": "Attributes give extra information to an element. They live inside the start tag as a name and a value."
+  },
+  {
+   "scene": "attributes",
+   "start": 105.01,
+   "end": 112.6,
+   "text": "The href attribute tells a link where to go. Always wrap attribute values in quotes."
+  },
+  {
+   "scene": "headings",
+   "start": 113.4,
+   "end": 122.35,
+   "text": "HTML Headings go from h1 to h6. Use h1 once for the main title, and smaller levels for sections beneath it."
+  },
+  {
+   "scene": "headings",
+   "start": 122.35,
+   "end": 129.6,
+   "text": "Choose headings for structure, not just for size, because search engines and screen readers depend on them."
+  },
+  {
+   "scene": "paragraphs",
+   "start": 130.4,
+   "end": 139.49,
+   "text": "Paragraphs use the p element. The browser ignores extra spaces and line breaks in your code."
+  },
+  {
+   "scene": "paragraphs",
+   "start": 139.49,
+   "end": 144.6,
+   "text": "To force a new line, use the br element."
+  },
+  {
+   "scene": "styles",
+   "start": 145.4,
+   "end": 154.87,
+   "text": "HTML Styles change how an element looks with the style attribute. Write a CSS property, a colon, and a value."
+  },
+  {
+   "scene": "styles",
+   "start": 154.87,
+   "end": 159.6,
+   "text": "Here the heading turns purple and the text grows larger."
+  },
+  {
+   "scene": "project1",
+   "start": 160.4,
+   "end": 170.44,
+   "text": "Time for Project I: a basic personal webpage. We combine what we learned: a title, a heading, a short paragraph, and a link."
+  },
+  {
+   "scene": "project1",
+   "start": 170.44,
+   "end": 179.6,
+   "text": "Notice how the browser shows each element the moment its line is complete. Try writing it yourself with your own name."
+  },
+  {
+   "scene": "formatting",
+   "start": 180.4,
+   "end": 188.26,
+   "text": "HTML Formatting adds meaning to text. Strong marks important text, em adds emphasis, and mark highlights."
+  },
+  {
+   "scene": "formatting",
+   "start": 188.26,
+   "end": 197.6,
+   "text": "Sub and sup make small text for chemistry and powers, and del and ins show removed and added text."
+  },
+  {
+   "scene": "quotations",
+   "start": 198.4,
+   "end": 207.47,
+   "text": "HTML Quotations: use blockquote for a long quote, q for a short inline quote, and cite for the title of a work."
+  },
+  {
+   "scene": "quotations",
+   "start": 207.47,
+   "end": 211.6,
+   "text": "The browser adds the quotation marks to q for you."
+  },
+  {
+   "scene": "comments",
+   "start": 212.4,
+   "end": 219.12,
+   "text": "HTML Comments are notes for humans. Write them between angle bracket, exclamation mark, dash dash."
+  },
+  {
+   "scene": "comments",
+   "start": 219.12,
+   "end": 223.6,
+   "text": "The browser hides them, so they are perfect for reminders."
+  },
+  {
+   "scene": "colors",
+   "start": 224.4,
+   "end": 232.47,
+   "text": "HTML Colors can be names like tomato, hex codes that start with a hash, or RGB values."
+  },
+  {
+   "scene": "colors",
+   "start": 232.47,
+   "end": 239.6,
+   "text": "Use the CSS color property for text, and background color for the box behind it."
+  },
+  {
+   "scene": "css",
+   "start": 240.4,
+   "end": 251.19,
+   "text": "HTML CSS styles many elements at once. Put a style block in your page, write a selector, then rules inside curly braces."
+  },
+  {
+   "scene": "css",
+   "start": 251.19,
+   "end": 255.6,
+   "text": "One rule here changes every paragraph on the page."
+  },
+  {
+   "scene": "project2",
+   "start": 256.4,
+   "end": 264.59,
+   "text": "Project II is a formatted, styled introduction page. We add a style block, emphasis, a quote, and colors."
+  },
+  {
+   "scene": "project2",
+   "start": 264.59,
+   "end": 269.6,
+   "text": "Plain text becomes a designed page in just a few lines."
+  },
+  {
+   "scene": "links",
+   "start": 270.4,
+   "end": 280.6,
+   "text": "HTML Links use the a element. The href attribute holds the destination, and the text between the tags is what people click."
+  },
+  {
+   "scene": "images",
+   "start": 281.4,
+   "end": 291.6,
+   "text": "HTML Images use the img element. The src attribute points to the file, and the alt attribute describes it for screen readers. Always include alt."
+  },
+  {
+   "scene": "icons",
+   "start": 292.4,
+   "end": 303.6,
+   "text": "A favicon is the small tab icon, added with a link element in the head. The HTML Page Title sits beside it, set by the title element."
+  },
+  {
+   "scene": "tables",
+   "start": 304.4,
+   "end": 315.6,
+   "text": "HTML Tables arrange data in rows and columns. Each tr is a row, th is a header cell, and td is a data cell. Use tables for data, not for page layout."
+  },
+  {
+   "scene": "lists",
+   "start": 316.4,
+   "end": 325.6,
+   "text": "HTML Lists come in two main kinds: ul for bullets, and ol for numbers. Each item sits inside an li element."
+  },
+  {
+   "scene": "project3",
+   "start": 326.4,
+   "end": 337.6,
+   "text": "In Project III we build a mini information page with a heading, an image, a list, and a table. Four elements working together."
+  },
+  {
+   "scene": "blockdiv",
+   "start": 338.4,
+   "end": 349.6,
+   "text": "Block and inline elements differ. A div is a block: it starts a new line. A span is inline: it stays inside the text."
+  },
+  {
+   "scene": "classid",
+   "start": 350.4,
+   "end": 363.6,
+   "text": "HTML Classes group elements: many elements can share one class name. An HTML ID is unique: one id belongs to one element only. In CSS, a dot targets a class and a hash targets an id."
+  },
+  {
+   "scene": "project4",
+   "start": 364.4,
+   "end": 379.6,
+   "text": "Project IV builds a structured page using div, classes, and IDs: a title area and cards that share one class. Notice how one class styles every card."
+  },
+  {
+   "scene": "buttons",
+   "start": 380.4,
+   "end": 391.25,
+   "text": "HTML Buttons use the button element. By itself a button does nothing. Add an onclick attribute, and the user can trigger code."
+  },
+  {
+   "scene": "buttons",
+   "start": 391.25,
+   "end": 401.6,
+   "text": "Watch the click: the text changes at once. Use type button, submit, or reset to say what the button is for."
+  },
+  {
+   "scene": "iframes",
+   "start": 402.4,
+   "end": 414.47,
+   "text": "HTML Iframes embed one page inside another. The src attribute loads the page, and the title attribute describes it for assistive technology."
+  },
+  {
+   "scene": "iframes",
+   "start": 414.47,
+   "end": 421.6,
+   "text": "Here a small page lives inside our page. Only embed sites you trust."
+  },
+  {
+   "scene": "javascript",
+   "start": 422.4,
+   "end": 433.12,
+   "text": "HTML JavaScript goes inside the script element. JavaScript can find an element by its id and change what it shows."
+  },
+  {
+   "scene": "javascript",
+   "start": 433.12,
+   "end": 442.24,
+   "text": "In this example, clicking the button runs a function that writes a new message into the paragraph."
+  },
+  {
+   "scene": "javascript",
+   "start": 442.24,
+   "end": 447.6,
+   "text": "HTML gives structure, CSS gives style, and JavaScript adds behavior."
+  },
+  {
+   "scene": "filepaths",
+   "start": 448.4,
+   "end": 459.25,
+   "text": "HTML File Paths tell the browser where a file lives. A relative path like images slash logo dot s v g starts from the current page."
+  },
+  {
+   "scene": "filepaths",
+   "start": 459.25,
+   "end": 467.6,
+   "text": "Two dots and a slash go up one folder. A full URL starts with https and points to another website."
+  },
+  {
+   "scene": "head",
+   "start": 468.4,
+   "end": 483.76,
+   "text": "The HTML Head holds information about the page that people do not see directly: the title, the character set, the viewport setting, links to style sheets, and scripts."
+  },
+  {
+   "scene": "head",
+   "start": 483.76,
+   "end": 487.6,
+   "text": "Everything visible belongs in the body instead."
+  },
+  {
+   "scene": "layout",
+   "start": 488.4,
+   "end": 503.04,
+   "text": "HTML Layout means arranging a page into areas. A typical layout has a header on top, navigation and main content in the middle, and a footer at the bottom."
+  },
+  {
+   "scene": "layout",
+   "start": 503.04,
+   "end": 509.6,
+   "text": "Flexbox, with display flex, places the navigation and the content side by side."
+  },
+  {
+   "scene": "responsive",
+   "start": 510.4,
+   "end": 524.77,
+   "text": "Responsive HTML adapts to every screen size. First, add the viewport meta tag in the head so phones do not zoom out."
+  },
+  {
+   "scene": "responsive",
+   "start": 524.77,
+   "end": 537.84,
+   "text": "Then use a CSS media query to change the layout. Watch the page shrink from desktop to tablet to phone."
+  },
+  {
+   "scene": "responsive",
+   "start": 537.84,
+   "end": 549.6,
+   "text": "When the width drops below seven hundred pixels, the media query stacks the cards in a single column."
+  },
+  {
+   "scene": "project5",
+   "start": 550.4,
+   "end": 565.34,
+   "text": "Project V is a responsive webpage with navigation and a flexible layout. A grid of cards shows three columns on a desktop."
+  },
+  {
+   "scene": "project5",
+   "start": 565.34,
+   "end": 579.6,
+   "text": "On a phone, the same page switches to one column. No code changes are needed between devices; the page simply adapts."
+  },
+  {
+   "scene": "code",
+   "start": 580.4,
+   "end": 594.68,
+   "text": "HTML Computer Code has special elements. Use code for a short piece of code, and pre to keep spaces and line breaks."
+  },
+  {
+   "scene": "code",
+   "start": 594.68,
+   "end": 609.6,
+   "text": "The kbd element marks keyboard keys, samp shows program output, and var marks a variable. Notice the monospace font the browser applies automatically."
+  },
+  {
+   "scene": "semantics",
+   "start": 610.4,
+   "end": 629.32,
+   "text": "HTML Semantics means choosing elements for their meaning. A div says nothing, but header, nav, main, article, section, aside and footer describe exactly what each part of the page is."
+  },
+  {
+   "scene": "semantics",
+   "start": 629.32,
+   "end": 640.03,
+   "text": "Watch the tree grow: the body contains a header with navigation, a main area, and a footer."
+  },
+  {
+   "scene": "semantics",
+   "start": 640.03,
+   "end": 647.6,
+   "text": "Search engines, screen readers and other developers all benefit from this meaning."
+  },
+  {
+   "scene": "project6",
+   "start": 648.4,
+   "end": 658.52,
+   "text": "Project VI is a semantic webpage. We replace generic divs with header, nav, main, article and footer."
+  },
+  {
+   "scene": "project6",
+   "start": 658.52,
+   "end": 674.6,
+   "text": "The page looks similar, but the structure now explains itself to browsers and assistive tools. The dashed outlines are only there to help you see the boxes."
+  },
+  {
+   "scene": "dialog",
+   "start": 675.4,
+   "end": 685.34,
+   "text": "The HTML Dialog element creates a popup box. It stays hidden until JavaScript calls show modal."
+  },
+  {
+   "scene": "dialog",
+   "start": 685.34,
+   "end": 699.01,
+   "text": "Watch the page dim behind it. The dialog contains a message and a close button inside a form that uses method dialog."
+  },
+  {
+   "scene": "dialog",
+   "start": 699.01,
+   "end": 704.6,
+   "text": "Always give users a clear way to close it."
+  },
+  {
+   "scene": "styleguide",
+   "start": 705.4,
+   "end": 716.86,
+   "text": "The HTML Style Guide gives habits for clean code. Use lowercase tag names, quote attribute values, and close your elements."
+  },
+  {
+   "scene": "styleguide",
+   "start": 716.86,
+   "end": 726.6,
+   "text": "Add the lang attribute to the html element, write alt text for images, and indent nested elements."
+  },
+  {
+   "scene": "entities",
+   "start": 727.4,
+   "end": 740.13,
+   "text": "HTML Entities let you show reserved characters. The less than sign would start a tag, so write ampersand l t semicolon instead."
+  },
+  {
+   "scene": "entities",
+   "start": 740.13,
+   "end": 754.6,
+   "text": "Entities also give us HTML Symbols, such as the copyright sign, the euro sign, and arrows. You can write them by name or by number."
+  },
+  {
+   "scene": "emojis",
+   "start": 755.4,
+   "end": 770.6,
+   "text": "HTML Emojis are just characters. Paste one directly, or use its number, like ampersand hash one two eight zero zero five."
+  },
+  {
+   "scene": "charsets",
+   "start": 771.4,
+   "end": 784.6,
+   "text": "HTML Charsets tell the browser how to read text. Add meta charset UTF-8 in the head. Without it, an accented letter can turn into strange symbols."
+  },
+  {
+   "scene": "urlencode",
+   "start": 785.4,
+   "end": 794.6,
+   "text": "URL encode replaces unsafe characters with a percent sign and a code. A space becomes percent twenty."
+  },
+  {
+   "scene": "xhtml",
+   "start": 795.4,
+   "end": 813.21,
+   "text": "Finally, HTML vs XHTML. XHTML is HTML written with the strict rules of XML. Every tag must be closed, so a line break is written br slash."
+  },
+  {
+   "scene": "xhtml",
+   "start": 813.21,
+   "end": 821.13,
+   "text": "Tag names must be lowercase, and attribute values must always have quotes."
+  },
+  {
+   "scene": "xhtml",
+   "start": 821.13,
+   "end": 839.6,
+   "text": "HTML5 is forgiving: the browser fixes small mistakes. XHTML refuses to display a page with errors. Today we write HTML5, but we keep the tidy habits of XHTML."
+  },
+  {
+   "scene": "project7",
+   "start": 840.4,
+   "end": 856.79,
+   "text": "Project VII combines everything into one mini website: semantic structure, a styled header, a form with an input, a button, and a dialog."
+  },
+  {
+   "scene": "project7",
+   "start": 856.79,
+   "end": 871.76,
+   "text": "Watch the page build itself. Then try it: the user types a name, clicks the button, and a friendly dialog appears."
+  },
+  {
+   "scene": "project7",
+   "start": 871.76,
+   "end": 879.6,
+   "text": "This one page uses elements, attributes, forms, and JavaScript together. Congratulations!"
+  },
+  {
+   "scene": "recap",
+   "start": 880.4,
+   "end": 889.07,
+   "text": "That is the full journey: fundamentals, content and structure, interactive HTML, and advanced concepts."
+  },
+  {
+   "scene": "recap",
+   "start": 889.07,
+   "end": 899.6,
+   "text": "Keep building small pages, and read your own code out loud. Thanks for watching, and happy coding."
+  }
+ ]
+}

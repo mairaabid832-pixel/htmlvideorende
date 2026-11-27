@@ -1,0 +1,84 @@
+start_s,end_s,scene,words,wpm,text
+0.4,11.5,intro,25,135,"Welcome to the HTML masterclass. This is your home for learning how web pages are built, from the very first tag to a finished website."
+11.5,25.72,intro,32,135,"Here is a quick introduction. HTML stands for HyperText Markup Language. It describes the structure of a page: which part is a heading, which is a paragraph, and which is a link."
+25.72,34.6,intro,20,135,"Over the next fifteen minutes we will write real code, and watch the browser build each element as we type."
+35.4,45.87,editors,24,138,"You do not need expensive software. HTML Editors are just text editors. Visual Studio Code is a popular free choice, and even Notepad works."
+45.87,54.6,editors,20,137,"Write your code, save the file with a dot h t m l ending, then open it in any browser."
+55.4,64.74,basic,18,116,HTML Basic means the skeleton that every page shares. The doctype tells the browser this is modern HTML.
+64.74,74.6,basic,19,116,"Inside the html element, the head holds information about the page, and the body holds everything people actually see."
+75.4,88.35,elements,29,134,"HTML Elements are built from a start tag, some content, and an end tag. The opening p tag, the text, and the closing p tag make one paragraph element."
+88.35,94.6,elements,14,134,"Remember: the tag is only the label, but the element is the whole thing."
+95.4,105.01,attributes,19,119,Attributes give extra information to an element. They live inside the start tag as a name and a value.
+105.01,112.6,attributes,15,119,The href attribute tells a link where to go. Always wrap attribute values in quotes.
+113.4,122.35,headings,21,141,"HTML Headings go from h1 to h6. Use h1 once for the main title, and smaller levels for sections beneath it."
+122.35,129.6,headings,17,141,"Choose headings for structure, not just for size, because search engines and screen readers depend on them."
+130.4,139.49,paragraphs,16,106,Paragraphs use the p element. The browser ignores extra spaces and line breaks in your code.
+139.49,144.6,paragraphs,9,106,"To force a new line, use the br element."
+145.4,154.87,styles,20,127,"HTML Styles change how an element looks with the style attribute. Write a CSS property, a colon, and a value."
+154.87,159.6,styles,10,127,Here the heading turns purple and the text grows larger.
+160.4,170.44,project1,23,137,"Time for Project I: a basic personal webpage. We combine what we learned: a title, a heading, a short paragraph, and a link."
+170.44,179.6,project1,21,138,Notice how the browser shows each element the moment its line is complete. Try writing it yourself with your own name.
+180.4,188.26,formatting,16,122,"HTML Formatting adds meaning to text. Strong marks important text, em adds emphasis, and mark highlights."
+188.26,197.6,formatting,19,122,"Sub and sup make small text for chemistry and powers, and del and ins show removed and added text."
+198.4,207.47,quotations,22,146,"HTML Quotations: use blockquote for a long quote, q for a short inline quote, and cite for the title of a work."
+207.47,211.6,quotations,10,145,The browser adds the quotation marks to q for you.
+212.4,219.12,comments,15,134,"HTML Comments are notes for humans. Write them between angle bracket, exclamation mark, dash dash."
+219.12,223.6,comments,10,134,"The browser hides them, so they are perfect for reminders."
+224.4,232.47,colors,17,126,"HTML Colors can be names like tomato, hex codes that start with a hash, or RGB values."
+232.47,239.6,colors,15,126,"Use the CSS color property for text, and background color for the box behind it."
+240.4,251.19,css,22,122,"HTML CSS styles many elements at once. Put a style block in your page, write a selector, then rules inside curly braces."
+251.19,255.6,css,9,122,One rule here changes every paragraph on the page.
+256.4,264.59,project2,18,132,"Project II is a formatted, styled introduction page. We add a style block, emphasis, a quote, and colors."
+264.59,269.6,project2,11,132,Plain text becomes a designed page in just a few lines.
+270.4,280.6,links,22,129,"HTML Links use the a element. The href attribute holds the destination, and the text between the tags is what people click."
+281.4,291.6,images,25,147,"HTML Images use the img element. The src attribute points to the file, and the alt attribute describes it for screen readers. Always include alt."
+292.4,303.6,icons,27,145,"A favicon is the small tab icon, added with a link element in the head. The HTML Page Title sits beside it, set by the title element."
+304.4,315.6,tables,32,171,"HTML Tables arrange data in rows and columns. Each tr is a row, th is a header cell, and td is a data cell. Use tables for data, not for page layout."
+316.4,325.6,lists,21,137,"HTML Lists come in two main kinds: ul for bullets, and ol for numbers. Each item sits inside an li element."
+326.4,337.6,project3,23,123,"In Project III we build a mini information page with a heading, an image, a list, and a table. Four elements working together."
+338.4,349.6,blockdiv,24,129,Block and inline elements differ. A div is a block: it starts a new line. A span is inline: it stays inside the text.
+350.4,363.6,classid,36,164,"HTML Classes group elements: many elements can share one class name. An HTML ID is unique: one id belongs to one element only. In CSS, a dot targets a class and a hash targets an id."
+364.4,379.6,project4,27,107,"Project IV builds a structured page using div, classes, and IDs: a title area and cards that share one class. Notice how one class styles every card."
+380.4,391.25,buttons,22,122,"HTML Buttons use the button element. By itself a button does nothing. Add an onclick attribute, and the user can trigger code."
+391.25,401.6,buttons,21,122,"Watch the click: the text changes at once. Use type button, submit, or reset to say what the button is for."
+402.4,414.47,iframes,22,109,"HTML Iframes embed one page inside another. The src attribute loads the page, and the title attribute describes it for assistive technology."
+414.47,421.6,iframes,13,109,Here a small page lives inside our page. Only embed sites you trust.
+422.4,433.12,javascript,20,112,HTML JavaScript goes inside the script element. JavaScript can find an element by its id and change what it shows.
+433.12,442.24,javascript,17,112,"In this example, clicking the button runs a function that writes a new message into the paragraph."
+442.24,447.6,javascript,10,112,"HTML gives structure, CSS gives style, and JavaScript adds behavior."
+448.4,459.25,filepaths,26,144,HTML File Paths tell the browser where a file lives. A relative path like images slash logo dot s v g starts from the current page.
+459.25,467.6,filepaths,20,144,Two dots and a slash go up one folder. A full URL starts with https and points to another website.
+468.4,483.76,head,28,109,"The HTML Head holds information about the page that people do not see directly: the title, the character set, the viewport setting, links to style sheets, and scripts."
+483.76,487.6,head,7,109,Everything visible belongs in the body instead.
+488.4,503.04,layout,29,119,"HTML Layout means arranging a page into areas. A typical layout has a header on top, navigation and main content in the middle, and a footer at the bottom."
+503.04,509.6,layout,13,119,"Flexbox, with display flex, places the navigation and the content side by side."
+510.4,524.77,responsive,22,92,"Responsive HTML adapts to every screen size. First, add the viewport meta tag in the head so phones do not zoom out."
+524.77,537.84,responsive,20,92,Then use a CSS media query to change the layout. Watch the page shrink from desktop to tablet to phone.
+537.84,549.6,responsive,18,92,"When the width drops below seven hundred pixels, the media query stacks the cards in a single column."
+550.4,565.34,project5,22,88,Project V is a responsive webpage with navigation and a flexible layout. A grid of cards shows three columns on a desktop.
+565.34,579.6,project5,21,88,"On a phone, the same page switches to one column. No code changes are needed between devices; the page simply adapts."
+580.4,594.68,code,22,92,"HTML Computer Code has special elements. Use code for a short piece of code, and pre to keep spaces and line breaks."
+594.68,609.6,code,23,92,"The kbd element marks keyboard keys, samp shows program output, and var marks a variable. Notice the monospace font the browser applies automatically."
+610.4,629.32,semantics,30,95,"HTML Semantics means choosing elements for their meaning. A div says nothing, but header, nav, main, article, section, aside and footer describe exactly what each part of the page is."
+629.32,640.03,semantics,17,95,"Watch the tree grow: the body contains a header with navigation, a main area, and a footer."
+640.03,647.6,semantics,12,95,"Search engines, screen readers and other developers all benefit from this meaning."
+648.4,658.52,project6,17,101,"Project VI is a semantic webpage. We replace generic divs with header, nav, main, article and footer."
+658.52,674.6,project6,27,101,"The page looks similar, but the structure now explains itself to browsers and assistive tools. The dashed outlines are only there to help you see the boxes."
+675.4,685.34,dialog,16,97,The HTML Dialog element creates a popup box. It stays hidden until JavaScript calls show modal.
+685.34,699.01,dialog,22,97,Watch the page dim behind it. The dialog contains a message and a close button inside a form that uses method dialog.
+699.01,704.6,dialog,9,97,Always give users a clear way to close it.
+705.4,716.86,styleguide,20,105,"The HTML Style Guide gives habits for clean code. Use lowercase tag names, quote attribute values, and close your elements."
+716.86,726.6,styleguide,17,105,"Add the lang attribute to the html element, write alt text for images, and indent nested elements."
+727.4,740.13,entities,22,104,"HTML Entities let you show reserved characters. The less than sign would start a tag, so write ampersand l t semicolon instead."
+740.13,754.6,entities,25,104,"Entities also give us HTML Symbols, such as the copyright sign, the euro sign, and arrows. You can write them by name or by number."
+755.4,770.6,emojis,21,83,"HTML Emojis are just characters. Paste one directly, or use its number, like ampersand hash one two eight zero zero five."
+771.4,784.6,charsets,26,118,"HTML Charsets tell the browser how to read text. Add meta charset UTF-8 in the head. Without it, an accented letter can turn into strange symbols."
+785.4,794.6,urlencode,17,111,URL encode replaces unsafe characters with a percent sign and a code. A space becomes percent twenty.
+795.4,813.21,xhtml,27,91,"Finally, HTML vs XHTML. XHTML is HTML written with the strict rules of XML. Every tag must be closed, so a line break is written br slash."
+813.21,821.13,xhtml,12,91,"Tag names must be lowercase, and attribute values must always have quotes."
+821.13,839.6,xhtml,28,91,"HTML5 is forgiving: the browser fixes small mistakes. XHTML refuses to display a page with errors. Today we write HTML5, but we keep the tidy habits of XHTML."
+840.4,856.79,project7,23,84,"Project VII combines everything into one mini website: semantic structure, a styled header, a form with an input, a button, and a dialog."
+856.79,871.76,project7,21,84,"Watch the page build itself. Then try it: the user types a name, clicks the button, and a friendly dialog appears."
+871.76,879.6,project7,11,84,"This one page uses elements, attributes, forms, and JavaScript together. Congratulations!"
+880.4,889.07,recap,14,97,"That is the full journey: fundamentals, content and structure, interactive HTML, and advanced concepts."
+889.07,899.6,recap,17,97,"Keep building small pages, and read your own code out loud. Thanks for watching, and happy coding."
